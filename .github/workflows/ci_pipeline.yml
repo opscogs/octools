@@ -155,7 +155,7 @@ jobs:
           pip install -e "./python[all]"
 
       - name: CSpell Check
-        uses: streetsidesoftware/cspell-action@v9
+        uses: streetsidesoftware/cspell-action@v10
         with:
           files: |
             docs/**/*.md
